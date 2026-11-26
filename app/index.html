@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<meta name="description" content="Hearth & Ledger: a household budget kept together — income, spending, bills and savings goals for one home, in one place.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">H&amp;L</span>
+    <span class="brand-text">Hearth <span class="brand-amp">&amp;</span> Ledger<small>The household budget, kept together</small></span>
+  </a>
+  <div class="month-switch" role="group" aria-label="Choose month">
+    <button id="month-prev" type="button" aria-label="Previous month">&larr;</button>
+    <span id="month-label">November 2026</span>
+    <button id="month-next" type="button" aria-label="Next month">&rarr;</button>
+  </div>
+</header>
+<div class="shell">
+  <nav class="sidenav" id="sidenav" aria-label="Budget sections">
+    <a href="#/" data-route="dashboard">Overview</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/goals" data-route="goals">Savings goals</a>
+    <a href="#/insights" data-route="insights">Insights</a>
+  </nav>
+  <main id="app" class="page"></main>
+</div>
+<footer class="sitefoot">
+  <p>Hearth &amp; Ledger keeps one household&rsquo;s money in one place: what came in, what went out, what is still to pay, and what is being saved for. Figures on every page come from the same ledger, so the totals always agree.</p>
+</footer>
+</body>
+</html>
