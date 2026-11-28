@@ -52,6 +52,11 @@ export const months = [
       { id: 's18', date: '2026-09-28', desc: 'Northgate Pharmacy', note: 'Prescriptions', cat: 'health', amount: 22.15 },
       { id: 's19', date: '2026-09-29', desc: 'Petal & Post', note: 'Flowers for Mum', cat: 'gifts', amount: 38 },
       { id: 's20', date: '2026-09-30', desc: 'Everyday Essentials', note: 'Toiletries restock', cat: 'personal', amount: 31.8 },
+      { id: 's21', date: '2026-09-07', desc: 'Rail season top-up', note: "Daniel's commute card", cat: 'transport', amount: 120 },
+      { id: 's22', date: '2026-09-10', desc: 'Stride Shoes', note: 'School shoes for Ana', cat: 'clothing', amount: 62 },
+      { id: 's23', date: '2026-09-14', desc: 'FitTrack gym', note: 'Joining fee and first month', cat: 'health', amount: 45 },
+      { id: 's24', date: '2026-09-15', desc: 'Maple Row Books', note: 'New-term novels, both kids', cat: 'kids', amount: 41.25 },
+      { id: 's25', date: '2026-09-27', desc: 'FreshMart', note: 'Pantry restock', cat: 'groceries', amount: 156.7 },
     ],
   },
   {
@@ -90,6 +95,11 @@ export const months = [
       { id: 'o21', date: '2026-10-30', desc: 'Stride Shoes', note: 'School shoes for Tom', cat: 'clothing', amount: 84.5 },
       { id: 'o22', date: '2026-10-30', desc: 'The Riverside Hall', note: 'Two concert tickets', cat: 'fun', amount: 72 },
       { id: 'o23', date: '2026-10-31', desc: 'Cuts & Co.', note: "Daniel's haircut", cat: 'personal', amount: 42 },
+      { id: 'o24', date: '2026-10-08', desc: 'Brightpath Dental', note: "Copay, Daniel's filling", cat: 'health', amount: 85 },
+      { id: 'o25', date: '2026-10-15', desc: 'Northgate Outfitters', note: 'Rain jacket for Daniel', cat: 'clothing', amount: 74 },
+      { id: 'o26', date: '2026-10-20', desc: 'Maple Row Books', note: 'Half-term reads', cat: 'kids', amount: 27.3 },
+      { id: 'o27', date: '2026-10-24', desc: 'Rail tickets', note: 'Weekend in Bath', cat: 'transport', amount: 88.4 },
+      { id: 'o28', date: '2026-10-31', desc: 'Greenway Market', note: 'Halloween shop', cat: 'groceries', amount: 88.15 },
     ],
   },
   {
@@ -140,6 +150,14 @@ export const months = [
       { id: 'n33', date: '2026-11-22', desc: 'Sunny Side Café', note: 'Sunday brunch', cat: 'dining', amount: 64.3 },
       { id: 'n34', date: '2026-11-23', desc: 'FreshMart', note: 'Weekly shop', cat: 'groceries', amount: 58.25 },
       { id: 'n35', date: '2026-11-25', desc: 'Golden Wok', note: 'Takeaway, late shift', cat: 'dining', amount: 51.2 },
+      { id: 'n36', date: '2026-11-19', desc: 'Everyday Essentials', note: 'Gloves and scarves', cat: 'clothing', amount: 38.9 },
+      { id: 'n37', date: '2026-11-20', desc: 'Everyday Essentials', note: 'Shampoo and soap', cat: 'personal', amount: 14.6 },
+      { id: 'n38', date: '2026-11-22', desc: 'Rail tickets', note: 'Day trip to Brighton', cat: 'transport', amount: 47.6 },
+      { id: 'n39', date: '2026-11-23', desc: 'Northgate Pharmacy', note: 'Cold and flu supplies', cat: 'health', amount: 18.75 },
+      { id: 'n40', date: '2026-11-23', desc: 'Tabletop Tavern', note: 'A puzzle for the shelf', cat: 'fun', amount: 19.99 },
+      { id: 'n41', date: '2026-11-23', desc: 'Kindred Gifts', note: 'Food bank collection', cat: 'gifts', amount: 25 },
+      { id: 'n42', date: '2026-11-24', desc: 'School photos', note: 'Ana and Tom, prints for the grandparents', cat: 'kids', amount: 32 },
+      { id: 'n43', date: '2026-11-24', desc: 'Harbor Hardware', note: 'Light bulbs and batteries', cat: 'home', amount: 21.4 },
     ],
   },
 ];
@@ -156,6 +174,8 @@ export const bills = [
   { id: 'b7', name: "Renter's insurance", detail: 'Shield Mutual', amount: 55, due: '2026-12-03', method: 'Auto-pay', paid: false },
   { id: 'b8', name: 'Mobile phones', detail: 'Two lines, family plan', amount: 92, due: '2026-12-05', method: 'Auto-pay', paid: false },
   { id: 'b9', name: 'Car insurance', detail: 'Hatchback, monthly premium', amount: 146, due: '2026-12-09', method: 'Auto-pay', paid: false },
+  { id: 'b10', name: 'Council tax', detail: 'City council, monthly', amount: 148, due: '2026-12-04', method: 'Auto-pay', paid: false },
+  { id: 'b11', name: 'Swimming lessons', detail: 'Ana and Tom, term fees', amount: 64, due: '2026-12-07', method: 'Manual', paid: false },
 ];
 
 // Bills already settled in November, for the record on the Bills page.
@@ -182,7 +202,7 @@ export const trend = [
   { month: 'June', income: 7050, spent: 3980, saved: 1500 },
   { month: 'July', income: 7120, spent: 4215, saved: 1450 },
   { month: 'August', income: 7180, spent: 4470, saved: 1300 },
-  { month: 'September', income: 7000, spent: 3201, saved: 1500 },
-  { month: 'October', income: 7180, spent: 3423, saved: 1750 },
-  { month: 'November', income: 7240, spent: 4005, saved: 1600 },
+  { month: 'September', income: 7000, spent: 3626, saved: 1500 },
+  { month: 'October', income: 7180, spent: 3786, saved: 1750 },
+  { month: 'November', income: 7240, spent: 4223, saved: 1600 },
 ];

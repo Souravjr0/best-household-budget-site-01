@@ -60,6 +60,32 @@ export function categorySpent(month, catId) {
     .reduce((sum, tx) => sum + tx.amount, 0);
 }
 
+// The ledger month before the given one, or null for the first month —
+// the Insights page reads this month against the last.
+export function previousMonth(month) {
+  const index = store.months.findIndex((m) => m.key === month.key);
+  return index > 0 ? store.months[index - 1] : null;
+}
+
+// One month's spending in weekly buckets — days 1-7, 8-14, 15-21 and
+// 22 to the month's end — for the Insights chart. Labels carry the
+// month's short name so the chart reads on its own.
+export function weeklySpend(month) {
+  const [year, mon] = month.key.split('-').map(Number);
+  const short = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][mon - 1];
+  const lastDay = new Date(year, mon, 0).getDate();
+  const spans = [[1, 7], [8, 14], [15, 21], [22, lastDay]];
+  return spans.map(([from, to]) => ({
+    label: `${from}–${to} ${short}`,
+    value: month.transactions
+      .filter((tx) => {
+        const day = Number(tx.date.split('-')[2]);
+        return day >= from && day <= to;
+      })
+      .reduce((sum, tx) => sum + tx.amount, 0),
+  }));
+}
+
 // One row per category: what was planned, what the ledger says was spent,
 // and the standing of the two. Standing is judged on the share used:
 // under 85% is on track, up to the line is close, past it is over.
@@ -116,4 +142,15 @@ export function addContribution(month, goalId, amount, dateIso) {
   if (!goal) return;
   goal.saved += amount;
   month.contributions.push({ goalId, amount, date: dateIso });
+}
+
+// The average a goal has taken in per ledger month, across every month on
+// the books — the Goals page turns it into a "funded by" projection. Goals
+// the monthly moves do not touch (the car, Christmas) return 0.
+export function goalMonthlyRate(goalId) {
+  const total = store.months.reduce(
+    (sum, m) => sum + m.contributions.filter((c) => c.goalId === goalId).reduce((s, c) => s + c.amount, 0),
+    0,
+  );
+  return total / store.months.length;
 }

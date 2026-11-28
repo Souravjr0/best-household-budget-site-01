@@ -8,14 +8,14 @@ An entry for make.fun's [best household budget site](https://make.fun/bounty/bes
 
 Hearth & Ledger is a complete household budget for one home — the Carter household at 14 Maple Row — kept as a single ledger that every page reads from, so the figures never disagree:
 
-- **Overview** — the month at a glance: money in, money out, moved to savings, left to spend; a chart of where the money went; every category budget with its standing; the next bills due; the savings goals; the latest entries. A month switcher in the header steps through September, October and November 2026, each with its own ledger.
+- **Overview** — the month at a glance under a hero band: what is left to spend, the month's money split between out, saved and left as a flow bar, and a savings-rate ring; then money in, money out, moved to savings and bills still to pay, each compared with last month; a chart of where the money went; every category budget with its standing and its own icon; the next bills due; the savings goals; the latest entries. A month switcher in the header steps through September, October and November 2026, each with its own ledger.
 - **Budgets** — one plan per category across 12 categories, with planned amounts you can edit in place; totals everywhere move with an edit.
 - **Transactions** — the full ledger for the month, grouped by day, with search, a category filter, an add-an-expense form and a delete button on every entry. Adding or deleting redraws the Overview, the budgets and the charts.
-- **Bills** — every regular payment falling due from 26 November into December, in the order it leaves the account, with a "mark paid" button that lowers the still-to-pay total at once, plus the bills already settled in November.
-- **Savings goals** — four goals (emergency fund, a Lisbon trip, the next car, Christmas) with balances, progress and top-up buttons that record the move in both the goal and the month.
-- **Insights** — six months of money in against money out as a chart drawn by the site itself, the month's spending split as a donut, and written notes on what stands out: the dining leak, the grocery pattern, the savings habit, December's squeeze.
+- **Bills** — every regular payment falling due from 26 November into December on a fortnight timeline and in the order it leaves the account, with a "mark paid" button that lowers the still-to-pay total at once, plus the bills already settled in November.
+- **Savings goals** — four goals (emergency fund, a Lisbon trip, the next car, Christmas) with balances, progress rings, a "funded by" projection from each goal's monthly pace, and top-up buttons that record the move in both the goal and the month.
+- **Insights** — six months of money in against money out as a chart drawn by the site itself, the month in weekly slices, the month's spending split as a donut, a table of what moved most since last month, and written notes on what stands out: the dining leak, the grocery pattern, the savings habit, December's squeeze.
 
-All figures are realistic sample data baked into the site (three months of income, budgets and 78 ledger entries, nine upcoming bills, four goals), and all of it is internally consistent: category spending is always added up from the transactions, never stored separately.
+All figures are realistic sample data baked into the site (three months of income, budgets and 96 ledger entries, eleven upcoming bills, four goals), and all of it is internally consistent: category spending is always added up from the transactions, never stored separately.
 
 ## Running it
 
